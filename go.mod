@@ -45,7 +45,7 @@ require (
 	go.opentelemetry.io/collector/component/componenttest v0.123.0
 	go.opentelemetry.io/collector/config/configauth v0.123.0
 	go.opentelemetry.io/collector/config/configgrpc v0.123.0
-	go.opentelemetry.io/collector/config/confighttp v0.123.0
+	go.opentelemetry.io/collector/config/confighttp v1.71.0
 	go.opentelemetry.io/collector/config/confighttp/xconfighttp v0.123.0
 	go.opentelemetry.io/collector/config/configretry v1.29.0
 	go.opentelemetry.io/collector/config/configtls v1.29.0
